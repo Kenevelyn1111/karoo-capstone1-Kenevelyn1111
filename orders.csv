@@ -1,0 +1,7 @@
+order_id,supplier_id,order_date,total_price,status
+101,1,2025-10-01,1500.00,Completed
+102,2,2025-10-05,2200.00,Completed
+103,3,2025-10-10,3100.00,Completed
+104,4,2025-11-02,1800.00,Completed
+105,5,2025-11-15,2500.00,Completed
+106,1,2025-12-01,2000.00,Completed
